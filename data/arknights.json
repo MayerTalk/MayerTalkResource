@@ -8879,6 +8879,24 @@
       "operator"
     ]
   ],
+  "char_618_acrbot": [
+    [
+      "“暴躁铁皮”",
+      "“暴躁鐵皮”",
+      "“baozaotiepi”",
+      "“bztp”",
+      0,
+      0,
+      0
+    ],
+    [
+      "",
+      "_2"
+    ],
+    [
+      "operator"
+    ]
+  ],
   "doctor": [
     [
       "博士",
@@ -39477,6 +39495,159 @@
       "enemy"
     ]
   ],
+  "enemy_9024_acsgnt": [
+    [
+      "“不眠雪山”",
+      "“不眠雪山”",
+      "“bumianxueshan”",
+      "“bmxs”",
+      0,
+      0,
+      "SP19"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_9025_aclts": [
+    [
+      "“一个小节”",
+      "“一個小節”",
+      "“yigexiaojie”",
+      "“ygxj”",
+      0,
+      0,
+      "SP32"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_9026_acltm": [
+    [
+      "“一个乐部”",
+      "“一個樂部”",
+      "“yigelebu”",
+      "“yglb”",
+      0,
+      0,
+      "SP33"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_9027_acfnca": [
+    [
+      "冲击之械",
+      "衝擊之械",
+      "chongjizhixie",
+      "cjzx",
+      0,
+      0,
+      "SP26"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_9028_acfncb": [
+    [
+      "量变之械",
+      "量變之械",
+      "liangbianzhixie",
+      "lbzx",
+      0,
+      0,
+      "SP27"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_9029_acfnc": [
+    [
+      "假想敌：械",
+      "假想敵：械",
+      "jiaxiangdi：xie",
+      "jxd：x",
+      0,
+      0,
+      "SP28"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_9029_acfnc_2": [
+    [
+      "假想敌：械",
+      "假想敵：械",
+      "jiaxiangdi：xie",
+      "jxd：x",
+      0,
+      0,
+      "SP28"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_9030_acpara": [
+    [
+      "萨卡兹子裔寄生者",
+      "薩卡茲子裔寄生者",
+      "sakaziziyijishengzhe",
+      "skzzyjsz",
+      0,
+      0,
+      "SP20"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_9031_acrefd": [
+    [
+      "假想敌：镜波",
+      "假想敵：鏡波",
+      "jiaxiangdi：jingbo",
+      "jxd：jb",
+      0,
+      0,
+      "SP21"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
   "enemy_9032_aclionk": [
     [
       "阿利斯泰尔，帝国余晖",
@@ -39503,6 +39674,142 @@
       0,
       0,
       "SAM"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_9034_acblk": [
+    [
+      "假想敌：影役",
+      "假想敵：影役",
+      "jiaxiangdi：yingyi",
+      "jxd：yy",
+      0,
+      0,
+      "SP22"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_9035_acspider": [
+    [
+      "假想敌：茧",
+      "假想敵：繭",
+      "jiaxiangdi：jian",
+      "jxd：j",
+      0,
+      0,
+      "SP29"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_9035_acspider_2": [
+    [
+      "假想敌：茧",
+      "假想敵：繭",
+      "jiaxiangdi：jian",
+      "jxd：j",
+      0,
+      0,
+      "SP29"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_9037_aceel": [
+    [
+      "假想敌：鳍",
+      "假想敵：鰭",
+      "jiaxiangdi：qi",
+      "jxd：q",
+      0,
+      0,
+      "SP31"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_9037_aceel_2": [
+    [
+      "假想敌：鳍",
+      "假想敵：鰭",
+      "jiaxiangdi：qi",
+      "jxd：q",
+      0,
+      0,
+      "SP31"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_9038_achest": [
+    [
+      "“模拟宝藏”",
+      "“模擬寶藏”",
+      "“monibaozang”",
+      "“mnbz”",
+      0,
+      0,
+      "SP23"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_9039_acrefm": [
+    [
+      "假想敌：镜眼",
+      "假想敵：鏡眼",
+      "jiaxiangdi：jingyan",
+      "jxd：jy",
+      0,
+      0,
+      "SP24"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_9040_accrit": [
+    [
+      "假想敌：丛生",
+      "假想敵：叢生",
+      "jiaxiangdi：congsheng",
+      "jxd：cs",
+      0,
+      0,
+      "SP25"
     ],
     [
       ""
