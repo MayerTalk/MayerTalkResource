@@ -1969,7 +1969,8 @@
     [
       "",
       "_2",
-      "_boc#2"
+      "_boc#2",
+      "_snow#9"
     ],
     [
       "operator"
@@ -6228,6 +6229,24 @@
       "operator"
     ]
   ],
+  "char_4152_morphs": [
+    [
+      "莫菲丝",
+      "莫菲絲",
+      "mofeisi",
+      "mfs",
+      0,
+      0,
+      "VC30"
+    ],
+    [
+      "",
+      "_2"
+    ],
+    [
+      "operator"
+    ]
+  ],
   "char_4155_talr": [
     [
       "裁度",
@@ -6823,7 +6842,8 @@
     ],
     [
       "",
-      "_2"
+      "_2",
+      "_epoque#61"
     ],
     [
       "operator"
@@ -7409,6 +7429,42 @@
       "_2",
       "_littlePony#1",
       "_witch#2"
+    ],
+    [
+      "operator"
+    ]
+  ],
+  "char_4240_roland": [
+    [
+      "罗兰",
+      "羅蘭",
+      "luolan",
+      "ll",
+      0,
+      0,
+      "VC31"
+    ],
+    [
+      "",
+      "_2"
+    ],
+    [
+      "operator"
+    ]
+  ],
+  "char_4241_renatu": [
+    [
+      "初旬",
+      "初旬",
+      "chuxun",
+      "cx",
+      0,
+      0,
+      "VC32"
+    ],
+    [
+      "",
+      "_2"
     ],
     [
       "operator"
@@ -13353,10 +13409,10 @@
   ],
   "enemy_10130_pycpok": [
     [
-      "碎壳螈\n",
-      "碎殼螈\n",
-      "suikeyuan\n",
-      "sky\n",
+      "碎壳螈\r\n",
+      "碎殼螈\r\n",
+      "suikeyuan\r\n",
+      "sky\r\n",
       0,
       0,
       "TD3"
@@ -15308,10 +15364,10 @@
   ],
   "enemy_10193_ubhh_2": [
     [
-      "撬棍追捕者\n",
-      "撬棍追捕者\n",
-      "qiaogunzhuibuzhe\n",
-      "qgzbz\n",
+      "撬棍追捕者\r\n",
+      "撬棍追捕者\r\n",
+      "qiaogunzhuibuzhe\r\n",
+      "qgzbz\r\n",
       0,
       0,
       "SW2"
@@ -15427,10 +15483,10 @@
   ],
   "enemy_10197_ublyb": [
     [
-      "酗酒滋事者\n",
-      "酗酒滋事者\n",
-      "xujiuzishizhe\n",
-      "xjzsz\n",
+      "酗酒滋事者\r\n",
+      "酗酒滋事者\r\n",
+      "xujiuzishizhe\r\n",
+      "xjzsz\r\n",
       0,
       0,
       "SW9"
@@ -16311,10 +16367,10 @@
   ],
   "enemy_10222_agtski_2": [
     [
-      "勇争第一的矿工\n",
-      "勇爭第一的礦工\n",
-      "yongzhengdiyidekuanggong\n",
-      "yzdydkg\n",
+      "勇争第一的矿工\r\n",
+      "勇爭第一的礦工\r\n",
+      "yongzhengdiyidekuanggong\r\n",
+      "yzdydkg\r\n",
       0,
       0,
       "TO04"
@@ -16447,10 +16503,10 @@
   ],
   "enemy_10226_agprnk_2": [
     [
-      "惊艳事热衷者\n",
-      "驚豔事熱衷者\n",
-      "jingyanshirezhongzhe\n",
-      "jysrzz\n",
+      "惊艳事热衷者\r\n",
+      "驚豔事熱衷者\r\n",
+      "jingyanshirezhongzhe\r\n",
+      "jysrzz\r\n",
       0,
       0,
       "TO12"
@@ -16464,10 +16520,10 @@
   ],
   "enemy_10227_agbomb": [
     [
-      "“惊喜信件”\n",
-      "“驚喜信件”\n",
-      "“jingxixinjian”\n",
-      "“jxxj”\n",
+      "“惊喜信件”\r\n",
+      "“驚喜信件”\r\n",
+      "“jingxixinjian”\r\n",
+      "“jxxj”\r\n",
       0,
       0,
       "TO13"
@@ -16532,10 +16588,10 @@
   ],
   "enemy_10229_agactr_2": [
     [
-      "炫目刀技厨师\n",
-      "炫目刀技廚師\n",
-      "xuanmudaojichushi\n",
-      "xmdjcs\n",
+      "炫目刀技厨师\r\n",
+      "炫目刀技廚師\r\n",
+      "xuanmudaojichushi\r\n",
+      "xmdjcs\r\n",
       0,
       0,
       "TO17"
@@ -16600,10 +16656,10 @@
   ],
   "enemy_10230_agkiro_2": [
     [
-      "热心肠老板\n",
-      "熱心腸老闆\n",
-      "rexinchanglaoban\n",
-      "rxclb\n",
+      "热心肠老板\r\n",
+      "熱心腸老闆\r\n",
+      "rexinchanglaoban\r\n",
+      "rxclb\r\n",
       0,
       0,
       "TO19"
@@ -16683,6 +16739,244 @@
       "enemy"
     ]
   ],
+  "enemy_10243_dctppr": [
+    [
+      "飞天试卷",
+      "飛天試卷",
+      "feitianshijuan",
+      "ftsj",
+      0,
+      0,
+      "DS01"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_10243_dctppr_2": [
+    [
+      "不及格试卷",
+      "不及格試卷",
+      "bujigeshijuan",
+      "bjgsj",
+      0,
+      0,
+      "DS02"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_10244_dctdog": [
+    [
+      "“吱呀”邮差",
+      "“吱呀”郵差",
+      "“zhiya”youchai",
+      "“zy”yc",
+      0,
+      0,
+      "DS03"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_10244_dctdog_2": [
+    [
+      "“吱呀吱呀”邮差",
+      "“吱呀吱呀”郵差",
+      "“zhiyazhiya”youchai",
+      "“zyzy”yc",
+      0,
+      0,
+      "DS04"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_10245_dcttur": [
+    [
+      "邪恶钢笔",
+      "邪惡鋼筆",
+      "xieegangbi",
+      "xegb",
+      0,
+      0,
+      "DS05"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_10245_dcttur_2": [
+    [
+      "超级邪恶钢笔",
+      "超級邪惡鋼筆",
+      "chaojixieegangbi",
+      "cjxegb",
+      0,
+      0,
+      "DS06"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_10246_dcttus": [
+    [
+      "“沉重的知识”",
+      "“沉重的知識”",
+      "“chenzhongdezhishi”",
+      "“czdzs”",
+      0,
+      0,
+      "DS05"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_10246_dcttus_2": [
+    [
+      "“沉重的知识”",
+      "“沉重的知識”",
+      "“chenzhongdezhishi”",
+      "“czdzs”",
+      0,
+      0,
+      "DS06"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_10247_dctles": [
+    [
+      "复仇向阳者",
+      "復仇向陽者",
+      "fuchouxiangyangzhe",
+      "fcxyz",
+      0,
+      0,
+      "DS07"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_10247_dctles_2": [
+    [
+      "火爆的复仇向阳者",
+      "火爆的復仇向陽者",
+      "huobaodefuchouxiangyangzhe",
+      "hbdfcxyz",
+      0,
+      0,
+      "DS08"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_10248_dctapm": [
+    [
+      "林中怪屋",
+      "林中怪屋",
+      "linzhongguaiwu",
+      "lzgw",
+      0,
+      0,
+      "DS09"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_10248_dctapm_2": [
+    [
+      "林中凶屋",
+      "林中兇屋",
+      "linzhongxiongwu",
+      "lzxw",
+      0,
+      0,
+      "DS10"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_10249_dctthf": [
+    [
+      "“雨天抱怨”",
+      "“雨天抱怨”",
+      "“yutianbaoyuan”",
+      "“ytby”",
+      0,
+      0,
+      "DS11"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_10249_dctthf_2": [
+    [
+      "强烈的“雨天抱怨”",
+      "強烈的“雨天抱怨”",
+      "qiangliede“yutianbaoyuan”",
+      "qld“ytby”",
+      0,
+      0,
+      "DS12"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
   "enemy_1024_mortar": [
     [
       "炮手",
@@ -16709,6 +17003,74 @@
       "Mortar Gunner Leader",
       "砲兵隊長",
       "A8"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_10250_dctmst": [
+    [
+      "简单视力表",
+      "簡單視力表",
+      "jiandanshilibiao",
+      "jdslb",
+      0,
+      0,
+      "DS13"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_10250_dctmst_2": [
+    [
+      "复杂视力表",
+      "複雜視力表",
+      "fuzashilibiao",
+      "fzslb",
+      0,
+      0,
+      "DS14"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_10251_dctpmg": [
+    [
+      "悠闲的萨卡兹巫师",
+      "悠閒的薩卡茲巫師",
+      "youxiandesakaziwushi",
+      "yxdskzws",
+      0,
+      0,
+      "DS15"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
+  "enemy_10251_dctpmg_2": [
+    [
+      "忙碌的萨卡兹巫师",
+      "忙碌的薩卡茲巫師",
+      "mangludesakaziwushi",
+      "mldskzws",
+      0,
+      0,
+      "DS16"
     ],
     [
       ""
@@ -31898,6 +32260,23 @@
       "enemy"
     ]
   ],
+  "enemy_1599_dctwch": [
+    [
+      "“邪恶巫婆”",
+      "“邪惡巫婆”",
+      "“xieewupo”",
+      "“xewp”",
+      0,
+      0,
+      "WW"
+    ],
+    [
+      ""
+    ],
+    [
+      "enemy"
+    ]
+  ],
   "enemy_1602_blksnk": [
     [
       "不死的黑蛇",
@@ -41056,6 +41435,40 @@
       "token"
     ]
   ],
+  "token_10072_roland_rabbtr": [
+    [
+      "玛丽·安",
+      "瑪麗·安",
+      "mali·an",
+      "ml·a",
+      0,
+      0,
+      0
+    ],
+    [
+      ""
+    ],
+    [
+      "token"
+    ]
+  ],
+  "token_10073_morphs_ghost": [
+    [
+      "卡尔顿",
+      "卡爾頓",
+      "kaerdun",
+      "ked",
+      0,
+      0,
+      0
+    ],
+    [
+      ""
+    ],
+    [
+      "token"
+    ]
+  ],
   "trap_001_crate": [
     [
       "障碍物",
@@ -45017,6 +45430,23 @@
       "trap"
     ]
   ],
+  "trap_340_dctnode": [
+    [
+      "“觉醒道标”",
+      "“覺醒道標”",
+      "“juexingdaobiao”",
+      "“jxdb”",
+      0,
+      0,
+      0
+    ],
+    [
+      ""
+    ],
+    [
+      "trap"
+    ]
+  ],
   "trap_341_dsjtzd": [
     [
       "自爆榴弹",
@@ -45040,6 +45470,23 @@
       "翻板",
       "fanban",
       "fb",
+      0,
+      0,
+      0
+    ],
+    [
+      ""
+    ],
+    [
+      "trap"
+    ]
+  ],
+  "trap_346_msos": [
+    [
+      "紧急部署信标",
+      "緊急部署信標",
+      "jinjibushuxinbiao",
+      "jjbsxb",
       0,
       0,
       0
